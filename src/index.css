@@ -109,3 +109,19 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+/* Layout: header, content and footer stacked; footer stays at the bottom */
+.app-shell { min-height: 100vh; display: flex; flex-direction: column; }
+.site-main { flex: 1; padding: 1.5rem; max-width: 1200px; width: 100%; margin: 0 auto; }
+.site-footer { padding: 1rem; text-align: center; }
+
+/* Navbar: flex-wrap lets links drop to a new line on narrow phones
+   instead of causing sideways scrolling */
+.navbar { display: flex; flex-wrap: wrap; align-items: center;
+          justify-content: space-between; gap: 1rem; padding: 1rem 1.5rem; }
+.navbar-links { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none;
+                margin: 0; padding: 0; }
+.nav-link.active { font-weight: bold; text-decoration: underline; }
+
+/* A visible focus ring for keyboard users (part of accessibility marks) */
+a:focus-visible, button:focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; }
